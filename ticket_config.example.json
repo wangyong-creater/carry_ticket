@@ -1,0 +1,17 @@
+{
+  "platform": "damai",
+  "item_id": "",
+  "detail_url": "",
+  "sale_start": "2026-05-15 20:00:00",
+  "open_minutes_before": 5,
+  "check_availability": false,
+  "check_interval_seconds": 60,
+  "keywords": [
+    "立即购买",
+    "选座购买",
+    "开抢",
+    "购买"
+  ],
+  "stop_when_keyword_found": true,
+  "notes": "先在官方页面登录账号、完成实名认证/观演人/地址信息。脚本只提醒和打开页面，不自动下单。"
+}

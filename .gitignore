@@ -1,0 +1,16 @@
+.idea/
+
+Pipfile
+cookies.pkl
+ticket_config.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+
+# Legacy auto-ordering scripts are kept local only and are not published.
+Automatic_ticket_purchase.py
+tools.py
+signcode.js
+images/

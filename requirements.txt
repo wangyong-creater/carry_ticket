@@ -1,0 +1,3 @@
+# The ticket assistant itself only uses the Python standard library.
+# Install this only if you want to regenerate the PDF guide.
+reportlab>=4.0.0
